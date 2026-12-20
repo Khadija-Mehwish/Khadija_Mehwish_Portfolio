@@ -1,0 +1,672 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap')
+
+// Variables
+$primary: #38bdf8
+$secondary: #0ea5e9
+$dark: #071b33
+$navy: #0b2545
+$light: #f0f9ff
+$text: #526579
+$white: #ffffff
+
+// Common Styling
+*
+  margin: 0
+  padding: 0
+  box-sizing: border-box
+  scroll-behavior: smooth
+
+body
+  font-family: 'Poppins', sans-serif
+  color: $text
+  background: $white
+  overflow-x: hidden
+
+section
+  scroll-margin-top: 75px
+
+.section-padding
+  padding: 100px 0
+
+// Navbar
+.navbar
+  background: rgba(7, 27, 51, 0.96)
+  padding: 15px 0
+  box-shadow: 0 3px 20px rgba(0, 0, 0, 0.1)
+
+  &-brand
+    color: $white
+    font-size: 28px
+    font-weight: 800
+
+    span
+      color: $primary
+
+    &:hover
+      color: $white
+
+  &-nav
+    gap: 12px
+
+  .nav-link
+    color: #dcecf7
+    font-size: 13px
+    font-weight: 500
+    transition: 0.3s
+
+    &:hover
+      color: $primary
+
+  .contact-nav
+    border: 1px solid $primary
+    border-radius: 25px
+    padding: 8px 18px !important
+
+.navbar-toggler
+  background: $white
+
+// Hero Section
+.hero-section
+  min-height: 100vh
+  display: flex
+  align-items: center
+  background: linear-gradient(120deg, $dark, #103b60)
+  padding: 130px 0 80px
+  position: relative
+  overflow: hidden
+
+  &::before
+    content: ""
+    width: 350px
+    height: 350px
+    border-radius: 50%
+    background: rgba(56, 189, 248, 0.08)
+    position: absolute
+    top: -100px
+    right: -80px
+
+  h1
+    color: $white
+    font-size: 48px
+    font-weight: 800
+    line-height: 1.3
+
+    span
+      color: $primary
+
+  h2
+    color: #c6e7fa
+    font-size: 24px
+    margin-top: 15px
+    font-weight: 500
+
+.hero-small-text
+  color: $primary
+  font-size: 13px
+  letter-spacing: 3px
+  font-weight: 600
+  margin-bottom: 20px
+
+  span
+    display: inline-block
+    width: 8px
+    height: 8px
+    background: $primary
+    border-radius: 50%
+    margin-right: 8px
+
+.hero-description
+  max-width: 560px
+  color: #c4d5e4
+  line-height: 1.9
+  margin: 20px 0 30px
+  font-size: 14px
+
+.hero-buttons
+  display: flex
+  flex-wrap: wrap
+  gap: 15px
+
+// Buttons
+.main-btn
+  background: $primary
+  color: $dark
+  border: 2px solid $primary
+  border-radius: 30px
+  padding: 12px 25px
+  font-size: 13px
+  font-weight: 600
+  transition: 0.3s
+
+  &:hover
+    background: transparent
+    color: $primary
+    transform: translateY(-3px)
+
+.outline-btn
+  border: 2px solid $primary
+  color: $primary
+  border-radius: 30px
+  padding: 12px 25px
+  font-size: 13px
+  font-weight: 600
+  transition: 0.3s
+
+  &:hover
+    background: $primary
+    color: $dark
+
+// Social Links
+.social-links
+  display: flex
+  gap: 15px
+  margin-top: 30px
+
+  a
+    width: 40px
+    height: 40px
+    border: 1px solid rgba(255, 255, 255, 0.3)
+    color: $primary
+    border-radius: 50%
+    display: flex
+    justify-content: center
+    align-items: center
+    text-decoration: none
+    transition: 0.3s
+
+    &:hover
+      background: $primary
+      color: $dark
+      transform: translateY(-5px)
+
+// Profile Image
+.hero-photo-frame
+  width: 100%
+  max-width: 370px
+  margin: 40px auto
+  padding: 12px
+  border: 2px solid $primary
+  border-radius: 25px
+  position: relative
+  background: rgba(255, 255, 255, 0.05)
+  animation: floatImage 4s ease-in-out infinite
+
+.profile-image
+  display: block
+  width: 100%
+  height: 355px
+  object-fit: cover
+  object-position: center
+  border-radius: 15px
+
+.photo-decoration
+  width: 70px
+  height: 70px
+  border-top: 5px solid $primary
+  border-left: 5px solid $primary
+  position: absolute
+  top: -15px
+  left: -15px
+  border-radius: 12px 0 0 0
+
+.photo-label
+  position: absolute
+  bottom: 25px
+  left: 50%
+  transform: translateX(-50%)
+  background: $dark
+  color: $white
+  border: 1px solid $primary
+  border-radius: 25px
+  padding: 10px 18px
+  font-size: 11px
+  white-space: nowrap
+
+// Section Heading
+.section-heading
+  text-align: center
+  margin-bottom: 55px
+
+  p
+    color: $secondary
+    font-size: 12px
+    letter-spacing: 3px
+    font-weight: 600
+
+  h2
+    color: $dark
+    font-size: 34px
+    font-weight: 700
+    margin-top: 10px
+
+    span
+      color: $secondary
+
+// About Section
+.about-image
+  background: $light
+  border-radius: 20px
+  padding: 20px
+  text-align: center
+  overflow: hidden
+
+  img
+    width: 100%
+    max-height: 330px
+    object-fit: contain
+
+.about-content
+  padding: 20px
+
+  h3
+    color: $dark
+    font-size: 25px
+    font-weight: 700
+    margin-bottom: 20px
+
+  p
+    font-size: 13px
+    line-height: 1.9
+
+.about-details
+  background: $light
+  border-left: 4px solid $primary
+  padding: 20px
+  margin: 25px 0
+  border-radius: 10px
+
+  div
+    display: flex
+    gap: 10px
+    margin-bottom: 12px
+    font-size: 12px
+    flex-wrap: wrap
+
+    &:last-child
+      margin-bottom: 0
+
+  strong
+    color: $dark
+
+// Skills Section
+.skills-section
+  background: #f3faff
+
+.skill-card
+  background: $white
+  padding: 30px
+  height: 100%
+  border-radius: 15px
+  border: 1px solid #e1f1fa
+  box-shadow: 0 5px 20px rgba(10, 60, 100, 0.04)
+  transition: 0.3s
+
+  &:hover
+    transform: translateY(-8px)
+    border-color: $primary
+    box-shadow: 0 12px 30px rgba(14, 165, 233, 0.12)
+
+  i
+    color: $secondary
+    font-size: 35px
+
+  h3
+    color: $dark
+    font-size: 19px
+    font-weight: 700
+    margin: 18px 0
+
+  ul
+    padding-left: 18px
+    margin-bottom: 0
+
+  li
+    font-size: 13px
+    margin-bottom: 9px
+
+// Projects Section
+.project-card
+  height: 100%
+  background: $white
+  padding: 30px
+  border: 1px solid #e1edf5
+  border-radius: 15px
+  transition: 0.3s
+
+  &:hover
+    transform: translateY(-8px)
+    box-shadow: 0 12px 30px rgba(14, 165, 233, 0.12)
+    border-color: $primary
+
+  h3
+    color: $dark
+    font-size: 17px
+    font-weight: 700
+    margin-bottom: 15px
+
+  p
+    font-size: 12px
+    line-height: 1.8
+
+.project-icon
+  width: 55px
+  height: 55px
+  background: $light
+  color: $secondary
+  display: flex
+  justify-content: center
+  align-items: center
+  border-radius: 12px
+  font-size: 27px
+  margin-bottom: 20px
+
+.project-tags
+  display: flex
+  flex-wrap: wrap
+  gap: 8px
+  margin-top: 20px
+
+  span
+    background: $light
+    color: #0879b5
+    padding: 6px 12px
+    font-size: 10px
+    border-radius: 20px
+
+// Education Section
+.education-section
+  background: #f3faff
+
+.education-card
+  max-width: 750px
+  margin: auto
+  background: $white
+  border-left: 5px solid $primary
+  border-radius: 15px
+  padding: 35px
+  display: flex
+  gap: 25px
+  align-items: flex-start
+  box-shadow: 0 5px 25px rgba(10, 60, 100, 0.05)
+  transition: 0.3s
+
+  &:hover
+    transform: translateY(-5px)
+
+  h3
+    color: $dark
+    font-size: 19px
+    margin: 12px 0
+    font-weight: 700
+
+  h4
+    color: $secondary
+    font-size: 14px
+
+  p
+    font-size: 12px
+    margin-bottom: 8px
+
+.education-icon
+  min-width: 60px
+  height: 60px
+  background: $light
+  color: $secondary
+  display: flex
+  align-items: center
+  justify-content: center
+  font-size: 30px
+  border-radius: 12px
+
+.education-date
+  color: $secondary
+  font-size: 12px
+  font-weight: 600
+
+// Certificates
+.certificate-card
+  height: 100%
+  padding: 15px
+  background: $white
+  border: 1px solid #e1edf5
+  border-radius: 12px
+  text-align: center
+  transition: 0.3s
+
+  &:hover
+    transform: translateY(-7px)
+    box-shadow: 0 10px 25px rgba(14, 165, 233, 0.12)
+
+  h3
+    color: $dark
+    font-size: 14px
+    font-weight: 700
+
+  p
+    color: $secondary
+    font-size: 11px
+
+.certificate-image
+  height: 180px
+  overflow: hidden
+  border-radius: 8px
+  background: $light
+  margin-bottom: 18px
+
+  img
+    width: 100%
+    height: 100%
+    object-fit: contain
+
+// Contact Section
+.contact-section
+  background: #f3faff
+
+.contact-info,
+.contact-form
+  background: $white
+  border-radius: 15px
+  padding: 30px
+  height: 100%
+  box-shadow: 0 5px 25px rgba(10, 60, 100, 0.05)
+
+.contact-info
+  h3
+    color: $dark
+    font-size: 23px
+    font-weight: 700
+    margin-bottom: 15px
+
+  > p
+    font-size: 12px
+    line-height: 1.9
+    margin-bottom: 30px
+
+.contact-item
+  display: flex
+  align-items: center
+  gap: 15px
+  margin-bottom: 25px
+
+  > i
+    width: 45px
+    height: 45px
+    background: $light
+    color: $secondary
+    border-radius: 10px
+    display: flex
+    justify-content: center
+    align-items: center
+    font-size: 20px
+
+  h4
+    color: $dark
+    font-size: 13px
+    margin-bottom: 5px
+
+  p
+    font-size: 11px
+    margin: 0
+
+.contact-form
+  label
+    color: $dark
+    font-size: 12px
+    font-weight: 600
+    margin-bottom: 8px
+
+  .form-control
+    border: 1px solid #dceaf3
+    padding: 12px
+    font-size: 12px
+    border-radius: 8px
+
+    &:focus
+      border-color: $primary
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.12)
+
+#formStatus
+  font-size: 12px
+  margin-top: 15px
+  color: #087c50
+
+// Footer
+.footer
+  background: $dark
+  text-align: center
+  padding: 45px 0 20px
+
+  h3
+    color: $white
+    font-size: 25px
+    font-weight: 700
+
+  span
+    color: $primary
+
+  p
+    color: #b9cddd
+    font-size: 12px
+    margin-top: 12px
+
+  .copyright
+    border-top: 1px solid rgba(255, 255, 255, 0.12)
+    padding-top: 20px
+
+.footer-social
+  display: flex
+  justify-content: center
+  gap: 15px
+  margin: 20px 0
+
+  a
+    color: $primary
+    font-size: 20px
+    transition: 0.3s
+
+    &:hover
+      color: $white
+      transform: translateY(-4px)
+
+// Back To Top
+.back-to-top
+  position: fixed
+  right: 20px
+  bottom: 20px
+  width: 42px
+  height: 42px
+  border-radius: 50%
+  background: $primary
+  color: $dark
+  display: flex
+  justify-content: center
+  align-items: center
+  text-decoration: none
+  font-size: 20px
+  opacity: 0
+  visibility: hidden
+  transition: 0.3s
+  z-index: 1000
+
+  &.show
+    opacity: 1
+    visibility: visible
+
+  &:hover
+    background: $dark
+    color: $white
+
+// Animation
+@keyframes floatImage
+  0%, 100%
+    transform: translateY(0)
+
+  50%
+    transform: translateY(-12px)
+
+// Responsive Design
+@media (max-width: 991px)
+  .navbar-nav
+    padding: 15px 0
+    gap: 5px
+
+  .hero-section
+    text-align: center
+
+    h1
+      font-size: 38px
+
+    h2
+      font-size: 19px
+
+  .hero-description
+    margin-left: auto
+    margin-right: auto
+
+  .hero-buttons,
+  .social-links
+    justify-content: center
+
+  .hero-photo-frame
+    margin-top: 60px
+
+@media (max-width: 767px)
+  .section-padding
+    padding: 70px 0
+
+  .section-heading h2
+    font-size: 27px
+
+  .hero-section h1
+    font-size: 32px
+
+  .profile-image
+    height: 285px
+
+  .education-card
+    flex-direction: column
+    padding: 25px
+
+  .about-content
+    padding: 25px 0
+
+@media (max-width: 480px)
+  .hero-section h1
+    font-size: 28px
+
+  .hero-buttons
+    flex-direction: column
+
+    .btn
+      width: 100%
+
+  .hero-photo-frame
+    max-width: 290px
+
+  .section-heading h2
+    font-size: 24px
+
+  .contact-info,
+  .contact-form
+    padding: 22px
